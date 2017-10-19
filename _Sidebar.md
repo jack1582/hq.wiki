@@ -1,5 +1,5 @@
 # HQ
-* usage
+* [usage](Home)
 * arguments
     * attr
     * url
